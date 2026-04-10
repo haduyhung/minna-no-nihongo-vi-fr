@@ -8,7 +8,7 @@ Dữ liệu từ vựng toàn bộ giáo trình **Minna no Nihongo Sơ cấp I &
 
 ```bash
 # Clone về dùng trực tiếp
-git clone https://github.com/<your-username>/minna-no-nihongo-vi-fr.git
+git clone https://github.com/haduyhung/minna-no-nihongo-vi-fr.git
 ```
 
 Hoặc copy file `index.js` vào dự án của bạn.
